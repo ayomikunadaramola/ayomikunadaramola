@@ -49,6 +49,7 @@ I work with **Python, SQL, PySpark, Apache Airflow, Kafka, dbt, AWS, Azure, Goog
 
 - **Microsoft Certified: Fabric Data Engineer Associate (DP-700)**
 - **Udacity — AWS-sponsored Agentic AI Engineering Nanodegree**
+- **Google Cloud Data Engineering – Professional Training & Skill Badges**
 - **ALX / ExploreAI Academy — Data Science Certificate**
 - **LL.B., Bowen University**
 
