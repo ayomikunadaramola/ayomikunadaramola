@@ -38,12 +38,12 @@ I work with **Python, SQL, PySpark, Apache Airflow, Kafka, dbt, AWS, Azure, Goog
 
 | Project | What it demonstrates | Stack |
 | --- | --- | --- |
-| [AegisData AI](https://github.com/ayomikunadaramola/aegisdata-ai) | Synthetic-commerce data pipeline with Bronze/Silver/Gold layers, Athena analytics, guarded AI-based data-quality explanations and offline CI. The project is a release candidate, **not a production deployment**. | PySpark, AWS S3, Athena, Bedrock, Streamlit, pytest |
-| [Customer 360 Analytics Lakehouse](https://github.com/ayomikunadaramola/customer-360-analytics-lakehouse) | End-to-end customer analytics across ingestion, Delta Lake transformation, analytical modelling, testing and reporting. | Spark, Delta Lake, MinIO, DuckDB, dbt, Power BI |
+| [Nexus360 AI](https://github.com/ayomikunadaramola/nexus360-ai) | Enterprise-style data platform integrating Medallion lakehouse architecture, dimensional modelling, data quality, business intelligence and governed agentic AI for analytical decision-making. | Python, PostgreSQL, PyArrow, Parquet, Docker, AWS Bedrock |
+| [AegisData AI](https://github.com/ayomikunadaramola/aegisdata-ai) | Synthetic-commerce data pipeline with Bronze/Silver/Gold layers, Athena analytics, guarded AI-based data-quality explanations and offline CI. | PySpark, AWS S3, Athena, Bedrock, Streamlit, pytest |
 | [Real-Time Fraud Detection Analytics](https://github.com/ayomikunadaramola/real-time-fraud-detection-analytics-platform) | Simulated financial transaction streaming, orchestrated analytics transformation and fraud monitoring data marts. | Kafka, Airflow, PostgreSQL, dbt, Docker |
+| [Customer 360 Analytics Lakehouse](https://github.com/ayomikunadaramola/customer-360-analytics-lakehouse) | End-to-end customer analytics across ingestion, Delta Lake transformation, analytical modelling, testing and reporting. | Spark, Delta Lake, MinIO, DuckDB, dbt, Power BI |
 | [NovaMart Multi-Agent RAG](https://github.com/ayomikunadaramola/novamart-multi-agent-rag) | Specialized agent orchestration, parallel policy retrieval, shared state, guardrails and AWS observability. | Bedrock AgentCore, Strands Agents, DynamoDB, RAG |
 | [PropTech360 Data Engineering](https://github.com/ayomikunadaramola/proptech360-data-engineering-pipeline) | Operational data validation, property-level analytical models and AWS-based SQL analytics. | Python, PySpark, PostgreSQL, S3, Lambda, Athena |
-| [Modern SQL Server Data Warehouse](https://github.com/ayomikunadaramola/Modern-SQL-Server-Data-Warehouse) | Bronze/Silver/Gold transformations and star-schema dimensional modelling. | SQL Server, T-SQL, ETL |
 
 ## Certifications & Education
 
