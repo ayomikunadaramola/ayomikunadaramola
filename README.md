@@ -2,9 +2,9 @@
 
 # Ayomikun Adaramola
 
-### Senior Data Engineer | Cloud Data Platforms | Agentic AI
+### Senior Data Engineer | Cloud Data Platforms | Applied AI Engineering
 
-Building reliable data pipelines, analytics platforms, and AI-assisted systems that turn complex data into actionable business insights.
+Building scalable cloud data platforms, reliable data pipelines and intelligent AI applications that transform complex data into actionable business insights.
 
 [Portfolio](https://ayomikun-adaramola.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/ayomikun-adaramola-/) · [GitHub Projects](https://github.com/ayomikunadaramola?tab=repositories)
 
@@ -14,7 +14,13 @@ Building reliable data pipelines, analytics platforms, and AI-assisted systems t
 
 ## About Me
 
-I am a Lagos-based **Senior Data Engineer** with 5+ years of data engineering experience. My work spans batch and streaming ingestion, ETL/ELT orchestration, data warehousing, lakehouse architecture, analytics engineering, and cloud data platforms.
+I am a Lagos-based Senior Data Engineer with a strong background in designing and building scalable cloud data platforms, batch and streaming pipelines, data warehouses, lakehouse architectures, and intelligent analytics solutions.
+
+My technical expertise spans Python, SQL, PySpark, Apache Airflow, Kafka, dbt, AWS, Azure, Google Cloud, and Microsoft Fabric.
+
+I also build and deploy Generative AI applications, Retrieval-Augmented Generation (RAG) pipelines, multi-agent systems, and AI-powered analytics solutions using Amazon Bedrock, AgentCore, Strands Agents, FastAPI, and other cloud-native technologies.
+
+My work focuses on combining reliable data engineering with applied AI to build secure, maintainable, and intelligent solutions that support real-world business decisions.
 
 I work with **Python, SQL, PySpark, Apache Airflow, Kafka, dbt, AWS, Azure, Google Cloud, and Microsoft Fabric**, and I'm extending those capabilities into **agentic AI and Retrieval-Augmented Generation (RAG)** on AWS.
 
